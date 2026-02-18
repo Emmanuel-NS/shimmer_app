@@ -20,11 +20,8 @@ Here are the key attributes used in `Shimmer.fromColors`:
 
 - I added a 3-second delay to simulate network latency so you can see the effect. normally, you would replace this with an actual API call when it comes to real apps.
 - Press the refresh button to see it again.
-- Screenshot of the final UI before and after loading:
-  ### Before loading:
+- Screenshot of the final UI:
   ![Shimmer Effect list](screenshots/shimmer.png)
-  ### After loading:
-  ![real list of items](screenshots\loaded.png)
 
 ## References
 - Shimmer package: https://pub.dev/packages/shimmer
